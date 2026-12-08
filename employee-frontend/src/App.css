@@ -1,0 +1,98 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #263b5e;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #263b5e;
+  margin: 20px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background-color: #f8f9fc;
+  border-radius: 8px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+button:hover {
+  background-color: #1749b5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  padding: 13px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #263b5e;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f5fa;
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: 96%;
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 650px;
+  }
+}

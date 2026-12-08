@@ -1,0 +1,16 @@
+# Java
+**/target/
+*.class
+
+# React
+**/node_modules/
+**/dist/
+
+# Environment files
+.env
+**/.env
+
+# IDE
+.settings/
+.classpath
+.project
